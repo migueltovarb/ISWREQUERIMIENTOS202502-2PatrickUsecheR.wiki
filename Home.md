@@ -1,15 +1,12 @@
 <h1 align="center">ESPECIFICACION DE REQUISITOS DE SOFTWARE (SRS)</h1>
-<h3 align="center">Sistema de Gestión de Reclamos y Solicitudes (SGRS)</h3>
-**Version: 1.0**
+<h2 align="center">Sistema de Gestión de Reclamos y Solicitudes (SGRS)</h2>
+<h3 align="center">Universidad Cooperativa de Colombia - Campus Pasto</h3>
 
-**Autor:**
+<p align="center"><strong>Ingenieria de Software</p>
+<p align="center"><b>Autor:</b> Useche Rosero Patrick Alejandro</p>
 
-Useche Rosero Patrick Alejandro
-
-**Fecha:**
-
-21/11/2025
-
+***
+# Presentación
 |INDICE|
 |------|
 |[1. INTRODUCCION](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2PatrickUsecheR/wiki/1.-INTRODUCCION)|
