@@ -1,4 +1,4 @@
-# Especificación de requisitos de software para SISTEMA DE REGISTRO Y SEGUIMIENTO DE RECLAMOS Y SOLICITUDES
+# Especificación de requisitos de software
 Aplicacion Web para Empresa de Servicios Públicos
 ### AUTOR: 
 PATRICK ALEJANDRO USECHE ROSERO
