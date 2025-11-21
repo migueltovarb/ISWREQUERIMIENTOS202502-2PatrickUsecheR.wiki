@@ -26,24 +26,3 @@ La información aquí presentada ha sido elaborada de acuerdo con el estandar **
 |[3. REQUISITOS DE INTERFAZ EXTERNA](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2PatrickUsecheR/wiki/3.-REQUISITOS-DE-INTERFAZ-EXTERNA)|
 |[4. CARACTERISTICAS DEL SISTEMA](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2PatrickUsecheR/wiki/4.-CARACTERISTICAS-DEL-SISTEMA)|
 |[5. REQUISITOS NO FUNCIONALES](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2PatrickUsecheR/wiki/5.-REQUISITOS-NO-FUNCIONALES)|
-
-# Visión del Proyecto
-El *Sistema de Gestión de Reclamos y Solicitudes (SGRS)** busca convertirse en una plataforma digital, intuitiva y confiable que permita a los clientes de la empresa de servicios públicos registrar sus reclamos y solicitudes, realizar seguimiento al estado de cada caso y recibir notificaciones sobre su resolucion.
-
-A nivel institucional, el sistema busca modernizar la atencion al cliente, optimizar los procesos internos y reducir tiempos de respuesta de reclamos y solicitudes.
-
-# Alcance Actual
-El alcance actual del proyecto incluye el desarrollo de las siguienres funcionalidades:
-* Registro de reclamos y solicitudes por parte de los clientes.
-* Inicio de sesión, registro y cierre de sesión seguros.
-* Seguimiento del estado de cada reclamo o solicitud.
-* Visualización del historial de reclamos y solicitudes.
-* Envío de notificaciones por correo electrónico.
-* Gestión de reclamos y solicitudes por parte de empleados de la empresa.
-* Administración de usuarios y permisos.
-* Interfaces web diferentes para cada tipo de usuario.
-
-# Alcance Futuro
-* ChatBot automatizado para consulta rápida de reclamos.
-* Módulo de encuestas de satisfacción.
-* Generación de reportes mensuales.
