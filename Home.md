@@ -1,8 +1,20 @@
-# Especificación de requisitos de software
-Aplicacion Web para Empresa de Servicios Públicos
-### AUTOR: 
-PATRICK ALEJANDRO USECHE ROSERO
+# ESPECIFICACION DE REQUISITOS DE SOFTWARE (SRS)
+**Sistema de Gestión de Reclamos y Solicitudes (SGRS)**
 
-### ENUNCIADO:
+**Version: 1.0**
 
-Una empresa de servicios públicos necesita un sistema donde los clientes puedan registrar reclamos o solicitudes, hacer seguimiento a su estado y recibir notificaciones sobre su resolución.
+**Autor:**
+
+Useche Rosero Patrick Alejandro
+
+**Fecha:**
+
+21/11/2025
+
+|INDICE|
+|------|
+|[1. INTRODUCCION](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2PatrickUsecheR/wiki/1.-INTRODUCCION)|
+|[2. DESCRIPCION GENERAL](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2PatrickUsecheR/wiki/2.-DESCRIPCION-GENERAL)|
+|[3. REQUISITOS DE INTERFAZ EXTERNA](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2PatrickUsecheR/wiki/3.-REQUISITOS-DE-INTERFAZ-EXTERNA)|
+|[4. CARACTERISTICAS DEL SISTEMA](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2PatrickUsecheR/wiki/4.-CARACTERISTICAS-DEL-SISTEMA)|
+|[5. REQUISITOS NO FUNCIONALES](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2PatrickUsecheR/wiki/5.-REQUISITOS-NO-FUNCIONALES)|
