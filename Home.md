@@ -1,4 +1,4 @@
-# <center>ESPECIFICACION DE REQUISITOS DE SOFTWARE (SRS)</center>
+# <p style="text-align:center;">ESPECIFICACION DE REQUISITOS DE SOFTWARE (SRS)</p>
 **Sistema de Gestión de Reclamos y Solicitudes (SGRS)**
 
 **Version: 1.0**
